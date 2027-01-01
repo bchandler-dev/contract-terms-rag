@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# AT&T's text stays on your machine
+documents/*.pdf
+data/
+chroma_db/
+results*.csv
+chat_log.md
+
+__pycache__/
+.venv/
+*.zip
+
+chat_log*.md
+1_17_2.md
+Test_Result_Excerpt_from_README
+*.mp4
+*.m4a
